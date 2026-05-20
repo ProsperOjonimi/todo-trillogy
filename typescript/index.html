@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module" defer src="./public/controller.js"></script>
+    <link rel="stylesheet" href="./public/style.css" />
+    <title>Todo</title>
+  </head>
+  <body>
+    <main class="container">
+      <h1 class="app-title">Todo</h1>
+
+      <div class="task-input-group">
+        <input type="text" placeholder="What needs to be done?" class="input-task" />
+        <button class="btn btn-add">Add</button>
+      </div>
+
+      <div class="task-list"></div>
+
+      <footer class="app-footer">
+        <span id="task-count">0 items left</span>
+      </footer>
+    </main>
+  </body>
+</html>
